@@ -1,2 +1,3 @@
-- 算法基础
-- 算法强化
+- Binary Search
+- Breadth-first search
+- Depth-first search
